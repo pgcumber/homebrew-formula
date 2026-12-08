@@ -3,8 +3,8 @@ class Pgcumber < Formula
   homepage "https://github.com/arkadiusjonczek/pgcumber"
   
   url "https://github.com/arkadiusjonczek/pgcumber.git",
-      tag:      "0.3.4",
-      revision: "be33f62a93e965e643f3ff8cc6f78c376a8e80eb"
+      tag:      "0.3.5",
+      revision: "e029e812a52a742a609e09f9fcdb3b4b717d8e29"
   
   license "MIT"
   depends_on "go" => :build
