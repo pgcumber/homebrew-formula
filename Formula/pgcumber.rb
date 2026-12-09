@@ -4,7 +4,7 @@ class Pgcumber < Formula
   
   url "https://github.com/arkadiusjonczek/pgcumber.git",
       tag:      "0.3.5",
-      revision: "26b590c65c5d2fa776da1d47c26171acbbc2ab1e"
+      revision: "48aaf99103becea7f70ed658dbb314dfdadd00bc"
   
   license "MIT"
   depends_on "go" => :build
