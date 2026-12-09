@@ -3,7 +3,7 @@ class Pgcumber < Formula
   homepage "https://github.com/arkadiusjonczek/pgcumber"
   
   url "https://github.com/arkadiusjonczek/pgcumber.git",
-      tag:      "0.3.5",
+      tag:      "0.3.6",
       revision: "7f63288414bf5c87316fe6a6d4653bc0838abc36"
   
   license "MIT"
